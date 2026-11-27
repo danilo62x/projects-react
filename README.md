@@ -6,8 +6,6 @@
 
 A project management front end built with React 19, TypeScript, Vite 6 and Tailwind CSS v4. It covers the working day of a small product team: a marketing site for the product, then an authenticated area with a Kanban board, task detail with checklists and comments, a personal task queue, a calendar, a delivery timeline and a team directory. Every record lives in a Zustand store persisted to `localStorage`, so the app runs with no backend and keeps your changes across reloads.
 
-Live preview: https://template.dev.br/preview/projects-react/
-
 ## Pages included
 
 15 route pages in `src/pages/`, split between the public site and the authenticated app:
@@ -91,15 +89,14 @@ Three locales ship with the template: English, Spanish and Brazilian Portuguese.
 
 ## The same system in other stacks
 
-The same project management system exists in five stacks, all sharing the screens and the visual identity. The static HTML build is also free:
+This template also exists in 4 other stacks, with the same screens and visual identity. All of them are free:
 
+- Vue 3: https://github.com/danilo62x/projects-vue3
+- Angular 19: https://github.com/danilo62x/projects-angular
+- Laravel 11: https://github.com/danilo62x/projects-laravel
 - Static HTML: https://github.com/danilo62x/projects-html
 
-The Vue 3, Angular and Laravel builds are paid, at https://template.dev.br
-
-## Support this project
-
-This template is free and MIT licensed. If it saves you time, you can support the work with a donation at https://template.dev.br/doar?template=projects-react
+More free templates (admin dashboards, vertical systems and Flutter apps): https://github.com/danilo62x?tab=repositories
 
 ## License
 

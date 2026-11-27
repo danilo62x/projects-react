@@ -6,8 +6,6 @@
 
 Front end de gestão de projetos feito com React 19, TypeScript, Vite 6 e Tailwind CSS v4. Ele cobre o dia a dia de um time de produto pequeno: um site de marketing do produto e, depois do login, uma área com quadro Kanban, detalhe de tarefa com checklists e comentários, fila pessoal de tarefas, calendário, timeline de entregas e diretório do time. Cada registro fica em uma store Zustand persistida no `localStorage`, então o app roda sem backend e mantém suas alterações entre recarregamentos.
 
-Demonstração ao vivo: https://template.dev.br/preview/projects-react/
-
 ## Páginas incluídas
 
 15 páginas de rota em `src/pages/`, divididas entre o site público e o app autenticado:
@@ -91,15 +89,14 @@ Três idiomas acompanham o template: inglês, espanhol e português do Brasil. O
 
 ## O mesmo sistema em outras stacks
 
-O mesmo sistema de gestão de projetos existe em cinco stacks, todas com as mesmas telas e a mesma identidade visual. A versão em HTML estático também é gratuita:
+Este template também existe em outras 4 tecnologias, com as mesmas telas e a mesma identidade visual. Todas são gratuitas:
 
+- Vue 3: https://github.com/danilo62x/projects-vue3
+- Angular 19: https://github.com/danilo62x/projects-angular
+- Laravel 11: https://github.com/danilo62x/projects-laravel
 - HTML estático: https://github.com/danilo62x/projects-html
 
-As versões Vue 3, Angular e Laravel são pagas, em https://template.dev.br
-
-## Apoie o projeto
-
-Este template é gratuito e licenciado sob MIT. Se ele te poupar tempo, você pode apoiar o trabalho com uma doação em https://template.dev.br/doar?template=projects-react
+Mais templates gratuitos (painéis admin, sistemas por segmento e apps Flutter): https://github.com/danilo62x?tab=repositories
 
 ## Licença
 
